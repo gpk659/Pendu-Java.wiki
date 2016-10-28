@@ -6,7 +6,7 @@ Le pendu est un jeu consistant à trouver un mot en devinant quelles sont les le
 Les deux joueurs dans cet exemple s'appellent Stéphane et Julien :
 
 Julien pense à un mot et dessine une rangée de tirets, chacun correspondant à une lettre de ce mot.
-Stéphane annonce une lettre.
+Stéphane annonce une lettre. /br
 La lettre fait-elle partie du mot ?
 Oui : Julien l'inscrit à sa place autant de fois qu'elle se trouve dans le mot.
 Non : Julien dessine le premier trait du pendu.
