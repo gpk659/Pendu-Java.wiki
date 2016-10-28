@@ -7,9 +7,9 @@ Les deux joueurs dans cet exemple s'appellent Jean et Julien :
 
 Julien pense à un mot et dessine une rangée de tirets, chacun correspondant à une lettre de ce mot.
 Jean annonce une lettre. 
-### La lettre fait-elle partie du mot ?
+#### La lettre fait-elle partie du mot ?
 Oui : Julien l'inscrit à sa place autant de fois qu'elle se trouve dans le mot.
 Non : Julien dessine le premier trait du pendu.
-### Le jeu se poursuit jusqu'à ce que :
+#### Le jeu se poursuit jusqu'à ce que :
 Jean gagne la partie en trouvant toutes les lettres du mot ou en le devinant correctement.
 Julien gagne la partie en complétant le dessin du pendu.
