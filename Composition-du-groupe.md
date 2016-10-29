@@ -1,5 +1,5 @@
 Groupe Componsé de : 
 
 * Grégory Pyck
-* Amine N.
+* Amine Nafia
 * Simon Barré
