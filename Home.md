@@ -13,3 +13,8 @@ Non : Julien dessine le premier trait du pendu.
 #### Le jeu se poursuit jusqu'à ce que :
 Jean gagne la partie en trouvant toutes les lettres du mot ou en le devinant correctement.
 Julien gagne la partie en complétant le dessin du pendu.
+
+### Illustration : 
+***
+![Illustration du Jeu ](http://www.regles-jeux-plein-air.com/wp-content/uploads/2015/04/Le-Pendu.png)
+
