@@ -1,6 +1,6 @@
-Fonction principale : Trouver un mot
+# Fonction principale : Trouver un mot
 
-Sous-fonctions :  
+### Sous-fonctions :  
 
 *  Multijoueurs
 
