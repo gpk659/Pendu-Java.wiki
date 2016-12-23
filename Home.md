@@ -19,7 +19,7 @@ Julien gagne la partie en complétant le dessin du pendu.
 ####Accueil du jeu :
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484485-2016-12-23-09-47-22.png)
 ####Pendant le jeu :
-Après avoir trouver quelques lettres mais qu'on a fait 6 erreurs (sur 7) :
+Après avoir trouvé quelques lettres mais qu'on a fait 6 erreurs (sur 7) :
 
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484485-2016-12-23-09-50-57.png)
 
@@ -27,6 +27,6 @@ Après avoir fait 7 erreurs, fin de la partie :
 
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484485-2016-12-23-09-52-59.png)
 
-Une fois le mot trouver (ici après 6 erreur) :
+Une fois le mot trouvé (ici après 6 erreurs) :
 
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484902-2016-12-23-09-51-42.png)
