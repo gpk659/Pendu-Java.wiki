@@ -23,4 +23,5 @@ Apres avoir trouver quelque lettre mais fait 6 erreurs (sur 7) :
 
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484485-2016-12-23-09-50-57.png)
 
+Apres avoir fait 7 erreurs, fin de la partie
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484485-2016-12-23-09-52-59.png)
