@@ -27,4 +27,6 @@ Apres avoir fait 7 erreurs, fin de la partie :
 
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484485-2016-12-23-09-52-59.png)
 
+Une fois le mots trouver (ici après 6 erreur) :
+
 ![Illustration du Jeu](http://image.noelshack.com/fichiers/2016/51/1482484902-2016-12-23-09-51-42.png)
