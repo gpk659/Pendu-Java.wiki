@@ -16,4 +16,4 @@ Julien gagne la partie en complétant le dessin du pendu.
 
 ### Illustration : 
 ***
-![Illustration du Jeu ](http://www.regles-jeux-plein-air.com/wp-content/uploads/2015/04/Le-Pendu.png)
+![Illustration du Jeu ]
